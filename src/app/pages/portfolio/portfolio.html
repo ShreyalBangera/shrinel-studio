@@ -1,0 +1,27 @@
+<section class="portfolio-hero py-5">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="row g-4">
+      <div class="col-md-6" *ngFor="let p of projects">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold">{{ p.title }}</h5>
+            <div class="small text-muted mb-2">{{ p.subtitle }}</div>
+            <p class="card-text text-muted mb-3">{{ p.summary }}</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <small class="text-muted">{{ p.duration }}</small>
+              <div>
+                <a *ngIf="p.repo" [href]="p.repo" target="_blank" class="btn btn-sm btn-outline-primary">View Repo</a>
+                <a *ngIf="p.live" [href]="p.live" target="_blank" class="btn btn-sm btn-outline-success ms-1">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

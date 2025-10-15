@@ -1,0 +1,19 @@
+<div class="card project-card shadow-sm border-0 h-100">
+  <div class="card-img-wrapper">
+    <img [src]="project.image" class="card-img-top" alt="{{ project.title }}">
+  </div>
+  <div class="card-body text-center">
+    <h5 class="card-title fw-bold text-primary">{{ project.title }}</h5>
+    <p class="card-text text-muted small">{{ project.description }}</p>
+
+    <div class="tech-stack mb-3">
+      <span *ngFor="let tech of project.technologies" class="badge bg-light text-dark me-1 border">
+        {{ tech }}
+      </span>
+    </div>
+
+    <a [href]="project.link" target="_blank" class="btn btn-sm btn-gradient">
+      <i class="bi bi-box-arrow-up-right me-1"></i> View Project
+    </a>
+  </div>
+</div>

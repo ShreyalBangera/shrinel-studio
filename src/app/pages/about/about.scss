@@ -1,0 +1,19 @@
+.about-section {
+  background: linear-gradient(180deg, #f8f9fa, #fff);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #007bff, #6610f2);
+  -webkit-text-fill-color: transparent;
+}
+
+.skills .badge {
+  font-size: 1rem;
+  padding: 0.6em 1.2em;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.skills .badge:hover {
+  transform: scale(1.1);
+}

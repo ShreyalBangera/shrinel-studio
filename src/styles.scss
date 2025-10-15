@@ -1,1 +1,94 @@
-/* You can add global styles to this file, and also import other style files */
+/* 🌸 Global Animated Pastel Gradient Theme */
+:root {
+  --primary-text: #1e40af;
+  --secondary-text: #374151;
+  --light-bg: #fafafa;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #fbc2eb, #a6c1ee, #d1fff3, #ffd6a5);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  color: var(--secondary-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌈 Animated gradient motion */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+nav {
+  background: white;
+  box-shadow: var(--shadow);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    img {
+      border-radius: 50%; /* makes it circular */
+      object-fit: cover;
+      background: white; /* optional, helps with contrast */
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-text {
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: var(--primary-text);
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color: var(--secondary-text);
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+
+    &:hover,
+    &.active {
+      color: var(--primary-text);
+    }
+  }
+}
+
+/* Button with Gradient */
+button,
+.btn {
+  background: linear-gradient(90deg, #fbc2eb, #a6c1ee);
+  border: none;
+  color: white;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease-in-out, opacity 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+  }
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #fbc2eb, #a6c1ee);
+  color: #1f2937;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
